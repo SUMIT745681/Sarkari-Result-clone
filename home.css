@@ -1,0 +1,32 @@
+.home{
+       
+    font-size: 25px; 
+    background-color: yellow;
+    border-left: 2px solid red;
+    border-right: 2px solid red;
+    border-radius: 20px;
+    padding-bottom: 40px;
+
+}
+
+body{
+    margin: 0px 300px 0px 300px;
+    position: static;
+   
+}
+
+h1{
+    text-align: center;
+    background-color: brown;
+    border-top: 2px solid red;
+    border-radius: 20px;
+}
+
+li{
+    padding-top: 25px;
+    color: blue;
+}   
+
+li:hover{
+    color: red;
+}

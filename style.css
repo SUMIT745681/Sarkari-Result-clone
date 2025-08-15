@@ -1,0 +1,439 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    
+}
+body{
+    margin-left: 150px;
+    margin-right: 150px;
+
+}
+
+
+
+.nav{
+    height: 150px;
+    width: auto;
+    background-color: brown;
+    display: flex;
+    align-items: center;
+
+}
+
+
+.text{
+    margin-left: 170px;
+    font-size: 18px;
+    color: white;
+}
+h4{
+    margin-left: 30px;
+}
+
+.home-1{
+    display: grid;
+    height: 50px;
+    width: auto;
+    background-color:white;
+    grid-template-rows: 1;
+    grid-template-columns: repeat(8,1fr);
+    column-gap: 1px;
+
+}
+
+.item{
+    background-color: black;
+    height: 50px;
+    width: auto;
+    color: white;
+    text-decoration: none;
+    text-align: center;
+    align-content: center;
+    font-size: 22px;
+
+
+}
+
+.item:hover{
+    background-color: blue;
+    color: red;
+}
+
+/* lines code */
+
+.line1{
+    font-size: 13px;
+    margin-top: 30px;
+    text-align: center;
+}
+.line2{
+    margin-top: 20px;
+    text-align: center;
+    color: red;
+    font-size: 12px;
+}
+.line3{
+    font-size: 13px;
+    margin-top: 20px;
+    text-align: center;
+    color: blue;
+  
+}
+
+h2{
+    text-decoration: underline;
+    
+
+}
+
+
+
+
+.line4{
+    font-size: 30px;
+    margin-top: 50px;
+    text-align: center;
+    background-color: blue;
+    color: white;
+    margin-left: 350px;
+    margin-right: 350px;
+    padding-bottom: 10px;
+    margin-bottom: 50px;
+    border: 2px solid red;
+    border-radius: 8px;
+
+}  
+
+/* 8 boxes---- */
+.box{
+    display: grid;
+    height: 125px;
+    width: auto;
+    background-color:white;
+    grid-template-rows: 2;
+    grid-template-columns: repeat(4,1fr);
+    column-gap: 2px;
+
+}
+
+.item1{
+    background-color: black;
+    height: 61px;
+    width: auto;
+    color: white;
+    text-decoration: none;
+    text-align: center;
+    align-content: center;
+    font-size: 22px;
+
+
+}
+
+#li1:hover{
+    color: red;
+    background-color: yellow;
+
+}
+
+#li2:hover{
+    color: red;
+    background-color: aqua;
+    
+}
+#li3:hover{
+    color: red;
+    background-color: bisque;
+    
+}
+
+#li4:hover{
+    color: red;
+    background-color: greenyellow;
+    
+}
+#li5:hover{
+    color: blue;
+    background-color: grey;
+    
+}
+#li6:hover{
+    color: blue;
+    background-color: antiquewhite;
+    
+}
+#li7:hover{
+    color: blue;
+    background-color: gold;
+    
+}
+#li8:hover{
+    color: blue;
+    background-color: sandybrown;
+    
+}
+
+
+#li1{
+    color: white;
+    background-color: rgb(144, 174, 164);
+    margin: 2px;
+    
+}
+  
+
+#li2{
+    color: white;
+    background-color: greenyellow;
+    margin: 2px;
+    
+}
+
+
+#li3{
+    color: white;
+    background-color: orange;
+    margin: 2px;
+    
+}
+
+#li4{
+    color: white;
+    background-color: brown;
+    margin: 2px;
+    
+}
+
+
+#li5{
+    background-color: red;
+    color: white;
+    margin: 2px;
+}
+
+#li6{
+    background-color: green;
+    color: white;
+    margin: 2px;
+    
+}
+
+#li7{
+    background-color: palevioletred;
+    color: white;
+    margin: 2px;
+    
+}
+
+#li8{
+    background-color: cornflowerblue;
+    color: white;
+    margin: 2px;
+    
+
+}
+
+/* list results ,admit cards, latest jobs -----*/
+
+.Main-1{
+    display: flex;
+    justify-content: space-between;
+    margin-top: 100px;
+    align-content: center;
+    background-color: white;
+    color: blue;
+    
+}
+h1{
+    background-color: brown;
+    color: white;
+    text-align: center;
+    justify-content: space-evenly;
+
+}
+
+li{
+    margin-top: 20px;
+    margin-bottom: 20px;
+    margin-left: 30px;
+    font-size: 20px;
+}
+
+li:hover{
+    color: gold;
+
+}
+
+
+.home{
+    border: 2px solid red;
+    margin-left: 5px;
+    margin-right: 5px;
+
+}
+.latest-jobs{
+    border: 2px solid red;
+    margin-left: 5px;
+    margin-right: 5px;
+
+}
+
+.results{
+    border: 2px solid red;
+    margin-left: 5px;
+    margin-right: 5px;
+
+}
+
+/* main-2 ke liye */
+
+.Main-2{
+    display: flex;
+    justify-content: space-between;
+    margin-top: 100px;
+    align-content: center;
+    background-color: white;
+    color: blue;
+    
+}
+h1{
+    background-color: brown;
+    color: white;
+    text-align: center;
+    justify-content: space-evenly;
+
+}
+
+li{
+    margin-top: 20px;
+    margin-bottom: 20px;
+    margin-left: 30px;
+    font-size: 20px;
+}
+
+li:hover{
+    color: gold;
+
+}
+
+
+.admit-card{
+    border: 2px solid red;
+    margin-left: 5px;
+    margin-right: 5px;
+
+}
+
+.answer-key{
+    border: 2px solid red;
+    margin-left: 5px;
+    margin-right: 5px;
+
+}
+
+.syllabus{
+    border: 2px solid red;
+    margin-left: 5px;
+    margin-right: 5px;
+
+}
+
+/* main 3 ke liye */
+
+.Main-3{
+    display: flex;
+    justify-content: space-between;
+    margin-top: 100px;
+    align-content: center;
+    background-color: white;
+    color: blue;
+    margin-right: 328px;
+    
+}
+h1{
+    background-color: brown;
+    color: white;
+    text-align: center;
+    justify-content: space-evenly;
+
+}
+
+li{
+    margin-top: 20px;
+    margin-bottom: 20px;
+    margin-left: 30px;
+    font-size: 20px;
+}
+
+li:hover{
+    color: red;
+
+}
+
+
+.search{
+    border: 2px solid red;
+    margin-left: 5px;
+    margin-right: 5px;
+
+}
+
+.contact-us{
+    border: 2px solid red;
+    margin-left: 5px;
+    margin-right: 5px;
+
+}
+
+
+
+/* end part box */
+
+h6{
+    text-align: center;
+    color: white;
+    background-color: brown;
+    font-size: 30px ;
+}   
+ 
+p{
+    margin: 40px;
+    font-size: 16px;
+    text-align: center;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.end{
+    border: 2px solid red;
+    margin-top: 100px;
+}
+
+.end1{
+    border: 2px solid red;
+    margin-top: 50px;
+}
+
+
+.page6{
+
+    display: flex;
+    justify-content: space-around;
+    background-color:azure;
+    color: black;
+    opacity: 0.7;
+    height: 180px;
+    border:2px solid black;
+    margin-top: 30px;
+
+}
+
+.ic{
+
+    margin-top: 25px;
+    font-size: 30px;
+    
+}
+
+
+
+
+
